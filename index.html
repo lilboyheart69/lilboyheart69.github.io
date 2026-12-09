@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manussawin Khokayjaykait (Heart) — Product, Data & Digital Solutions Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0F2C59',
+            accent: '#0369A1',
+            accentLight: '#E0F2FE',
+            ink: '#1F2937',
+            muted: '#4B5563'
+          },
+          fontFamily: {
+            sans: ['Inter', 'Prompt', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', 'Prompt', system-ui, sans-serif; }
+    .modal-backdrop { background: rgba(15, 44, 89, 0.58); backdrop-filter: blur(4px); }
+    .bar-fill { transition: width 0.6s ease; }
+  </style>
+</head>
+<body class="bg-slate-50 text-ink antialiased">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-navy text-white font-bold flex items-center justify-center text-sm">MK</span>
+        <div class="leading-tight">
+          <div class="font-bold text-navy text-sm sm:text-base">Manussawin (Heart)</div>
+          <div class="text-[11px] text-muted hidden sm:block">Product, Data &amp; Digital Solutions</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-muted">
+        <a href="#projects" class="hover:text-navy transition" data-i18n="navProjects">Case Studies</a>
+        <a href="#workflow" class="hover:text-navy transition" data-i18n="navWorkflow">How I Work</a>
+        <a href="#skills" class="hover:text-navy transition" data-i18n="navSkills">Skills</a>
+        <a href="#contact" class="hover:text-navy transition" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="langToggle" onclick="toggleLang()" class="px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-navy hover:bg-slate-100 transition">
+          TH
+        </button>
+        <a href="assets/resume-en.pdf" target="_blank" download class="px-3.5 py-2 rounded-lg bg-navy text-white text-xs sm:text-sm font-semibold hover:bg-accent transition shadow-sm" data-i18n="navResume">
+          Resume PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accentLight text-accent text-xs font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          <span data-i18n="heroBadge">Open for Internship · Product, Data &amp; Digital Solutions</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-tight mb-5" data-i18n="heroTitle">
+          Turning operational data &amp; user research into high-ROI digital solutions.
+        </h1>
+
+        <p class="text-base sm:text-lg text-muted leading-relaxed mb-8" data-i18n="heroDesc">
+          Undergraduate in Digital Transformation &amp; Innovation at Thammasat University bridging Data &amp; Business Analysis, UX/UI Product Design, and AI-Assisted Prototyping—delivering real-world solutions in partnership with EGAT, NIA, and DGA.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 mb-10">
+          <a href="#projects" class="px-5 py-3 rounded-xl bg-navy text-white font-semibold text-sm hover:bg-accent transition shadow-sm" data-i18n="heroCtaPrimary">
+            Explore Case Studies
+          </a>
+          <a href="assets/resume-en.pdf" target="_blank" class="px-5 py-3 rounded-xl bg-white border border-slate-300 text-navy font-semibold text-sm hover:border-navy transition" data-i18n="heroCtaSecondary">
+            View Resume (PDF)
+          </a>
+        </div>
+
+        <div class="pt-6 border-t border-slate-200">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3" data-i18n="heroPartnersLabel">
+            Academic &amp; National Partner Projects
+          </p>
+          <div class="flex flex-wrap items-center gap-2.5 text-xs font-semibold text-navy">
+            <span class="px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200">EGAT · Electricity Generating Authority of Thailand</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200">NIA · National Innovation Agency</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200">DGA · Digital Government Development Agency</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Strip -->
+  <section class="bg-navy text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-sky-300">3</div>
+        <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="stat1">National-Partner Projects (EGAT, NIA, DGA)</div>
+      </div>
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-sky-300">959K+</div>
+        <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="stat2">Real Hourly EV Charging Records Analyzed</div>
+      </div>
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-sky-300">225</div>
+        <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="stat3">EV Stations Backtested (No Data Leakage)</div>
+      </div>
+      <div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-sky-300">15</div>
+        <div class="text-xs sm:text-sm text-slate-200 mt-1" data-i18n="stat4">Citizens Researched (Ages 18–60+)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Case Studies -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-navy" data-i18n="projHeading">Featured Case Studies</h2>
+      <p class="text-sm sm:text-base text-muted mt-2" data-i18n="projSubheading">
+        Click "Read Case Study" for full problem framing, methodology, charts, and validation—or launch the live interactive demos directly.
+      </p>
+    </div>
+
+    <div class="space-y-8">
+
+      <!-- Project 1: BackEN EV Intelligence -->
+      <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12">
+        <div class="lg:col-span-5 bg-gradient-to-br from-navy to-accent p-6 text-white flex flex-col justify-between">
+          <!-- SWAP IMAGE HERE: Replace this preview card with <img src="assets/backen/preview.webp" class="w-full h-full object-cover" /> -->
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-white/15 text-[11px] font-semibold tracking-wide uppercase mb-4">
+              EGAT · Nov 2026
+            </span>
+            <h3 class="text-2xl font-extrabold leading-snug mb-2">BackEN EV Intelligence</h3>
+            <p class="text-sm text-sky-100" data-i18n="p1Tagline">
+              Investment decision-support web app for EGAT's EleX EV charging network
+            </p>
+          </div>
+          <div class="grid grid-cols-3 gap-2.5 mt-6 pt-5 border-t border-white/15">
+            <div class="bg-white/10 rounded-xl p-3">
+              <div class="text-lg font-extrabold text-amber-300">87%</div>
+              <div class="text-[11px] text-sky-100 leading-tight mt-0.5" data-i18n="p1M1">Slow-payback detection (5km)</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3">
+              <div class="text-lg font-extrabold text-amber-300">~62.4M</div>
+              <div class="text-[11px] text-sky-100 leading-tight mt-0.5" data-i18n="p1M2">THB risk avoided (20 sites)</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3">
+              <div class="text-lg font-extrabold text-amber-300">225</div>
+              <div class="text-[11px] text-sky-100 leading-tight mt-0.5" data-i18n="p1M3">Stations backtested</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Data &amp; Business Analysis</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Geospatial &amp; Huff Model</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Erlang B Queueing</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">NPV / IRR / Payback</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-4" data-i18n="p1Summary">
+              6 in 10 EleX stations opened in 2024–2025 exceeded EGAT's 7-year payback target (~3M THB per DC cabinet). I led the design of an internal decision-support app analyzing 6 months of real hourly charging data (959,920 sessions across 500 stations) to answer two questions: when to expand existing chargers and where to open new stations.
+            </p>
+            <ul class="text-sm text-ink space-y-1.5 mb-6 list-disc pl-5">
+              <li data-i18n="p1B1">Built two financial &amp; operational models: Charger Expansion (Erlang B) and New Station Siting (6-factor scoring + competitor map).</li>
+              <li data-i18n="p1B2">Specified automated hourly screening with department-specific email alerts and strict REAL / DERIVED / SIMULATED data labels.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button onclick="openModal('backen')" class="px-4 py-2.5 rounded-xl bg-navy text-white text-sm font-semibold hover:bg-accent transition" data-i18n="btnCaseStudy">
+                Read Case Study
+              </button>
+              <a href="https://backen-ev-demo.vercel.app" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl border border-slate-300 text-navy text-sm font-semibold hover:border-navy transition inline-flex items-center gap-1.5">
+                <span data-i18n="btnLiveDemo">Launch Live Demo</span> ↗
+              </a>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-2.5" data-i18n="p1Note">
+              * Public demo uses sample/simulated datasets to demonstrate features without exposing internal EGAT data.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: ONE DAY THAI LIFE -->
+      <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12">
+        <div class="lg:col-span-5 bg-gradient-to-br from-amber-700 to-amber-500 p-6 text-white flex flex-col justify-between">
+          <!-- SWAP IMAGE HERE: Replace this preview card with <img src="assets/oneday/preview.webp" class="w-full h-full object-cover" /> -->
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-white/20 text-[11px] font-semibold tracking-wide uppercase mb-4">
+              NIA Thailand · Dec 2026
+            </span>
+            <h3 class="text-2xl font-extrabold leading-snug mb-2">ONE DAY THAI LIFE</h3>
+            <p class="text-sm text-amber-50" data-i18n="p2Tagline">
+              Mobile-first Bangkok one-day trip planner &amp; local workshop marketplace
+            </p>
+          </div>
+          <div class="grid grid-cols-3 gap-2.5 mt-6 pt-5 border-t border-white/20">
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-lg font-extrabold">600</div>
+              <div class="text-[11px] text-amber-50 leading-tight mt-0.5" data-i18n="p2M1">Year-1 target bookings</div>
+            </div>
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-lg font-extrabold">120 ฿</div>
+              <div class="text-[11px] text-amber-50 leading-tight mt-0.5" data-i18n="p2M2">Projected CAC</div>
+            </div>
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-lg font-extrabold">PDPA</div>
+              <div class="text-[11px] text-amber-50 leading-tight mt-0.5" data-i18n="p2M3">Compliant handoff</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Product Strategy &amp; Lean Canvas</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Mobile-First UX</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Accessibility</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Unit Economics</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-4" data-i18n="p2Summary">
+              Planning a realistic 1-day trip in Bangkok across fragmented platforms is time-consuming, while local craft &amp; food workshops struggle to reach customers. I designed and prototyped a mobile-first planner turning plain-language preferences into conflict-free itineraries with Plan Recovery and Ride Handoff.
+            </p>
+            <ul class="text-sm text-ink space-y-1.5 mb-6 list-disc pl-5">
+              <li data-i18n="p2B1">Accessible drag-to-reorder timeline supporting keyboard navigation and Thai screen readers, plus automatic travel buffers &amp; budget range.</li>
+              <li data-i18n="p2B2">Designed 5–10% commission model (8% base, zero markup to tourists) and Year-1 funnel (6,000 visitors → 600 confirmed bookings).</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <button onclick="openModal('oneday')" class="px-4 py-2.5 rounded-xl bg-navy text-white text-sm font-semibold hover:bg-accent transition" data-i18n="btnCaseStudy">
+              Read Case Study
+            </button>
+            <a href="https://lilboyheart69.github.io/one-day-thai-life/" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl border border-slate-300 text-navy text-sm font-semibold hover:border-navy transition inline-flex items-center gap-1.5">
+              <span data-i18n="btnLiveDemo">Launch Live Demo</span> ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Tang Rath UX/UI Redesign -->
+      <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12">
+        <div class="lg:col-span-5 bg-gradient-to-br from-emerald-800 to-emerald-600 p-6 text-white flex flex-col justify-between">
+          <!-- SWAP IMAGE HERE: Replace this preview card with <img src="assets/tangrath/preview.webp" class="w-full h-full object-cover" /> -->
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-white/20 text-[11px] font-semibold tracking-wide uppercase mb-4">
+              Presented to DGA · Nov 2026
+            </span>
+            <h3 class="text-2xl font-extrabold leading-snug mb-2" data-i18n="p3Title">UX/UI Redesign: "Tang Rath" App</h3>
+            <p class="text-sm text-emerald-50" data-i18n="p3Tagline">
+              "One Government, One Experience": citizen-first redesign for all ages
+            </p>
+          </div>
+          <div class="grid grid-cols-3 gap-2.5 mt-6 pt-5 border-t border-white/20">
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-lg font-extrabold">3.23/5</div>
+              <div class="text-[11px] text-emerald-50 leading-tight mt-0.5" data-i18n="p3M1">Lowest score (Verification)</div>
+            </div>
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-lg font-extrabold">5 / 13</div>
+              <div class="text-[11px] text-emerald-50 leading-tight mt-0.5" data-i18n="p3M2">Completed a transaction</div>
+            </div>
+            <div class="bg-white/15 rounded-xl p-3">
+              <div class="text-lg font-extrabold">V4</div>
+              <div class="text-[11px] text-emerald-50 leading-tight mt-0.5" data-i18n="p3M3">Iterated prototype</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">User Research &amp; Journey Mapping</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Information Architecture</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Usability Testing</span>
+              <span class="px-2.5 py-1 rounded-full bg-slate-100 text-navy text-xs font-semibold">Inclusive Design</span>
+            </div>
+            <p class="text-sm text-muted leading-relaxed mb-4" data-i18n="p3Summary">
+              Researched 15 citizens aged 18–60+ (13 surveys + 2 farmer interviews) across a 7-touchpoint user journey. Translated pain points into 3 core solutions—Easy Verification, Smart Service Finder, and Clear Status Tracker—then iterated to Prototype V4 based on usability testing and presented to DGA.
+            </p>
+            <ul class="text-sm text-ink space-y-1.5 mb-6 list-disc pl-5">
+              <li data-i18n="p3B1">Usability testing (3 participants, 3 tasks) revealed 3/3 missed recommended services (Task 2 avg: 132.7s).</li>
+              <li data-i18n="p3B2">Redesigned Prototype V4 to prompt interest selection post-login and route users straight to "Recommended for you".</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center gap-3">
+              <button onclick="openModal('tangrath')" class="px-4 py-2.5 rounded-xl bg-navy text-white text-sm font-semibold hover:bg-accent transition" data-i18n="btnCaseStudy">
+                Read Case Study
+              </button>
+              <a href="https://claude.ai/artifact/UFFLcwb1UUcPwvpkAssQnm" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl border border-slate-300 text-navy text-sm font-semibold hover:border-navy transition inline-flex items-center gap-1.5">
+                <span data-i18n="btnPrototype">Open Clickable Prototype</span> ↗
+              </a>
+              <span class="text-xs font-mono bg-emerald-50 text-emerald-800 border border-emerald-200 px-2.5 py-1 rounded-lg">
+                Demo PIN: 123456
+              </span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- How I Work -->
+  <section id="workflow" class="bg-white border-y border-slate-200 py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy" data-i18n="wfHeading">How I Work</h2>
+        <p class="text-sm sm:text-base text-muted mt-2" data-i18n="wfSub">
+          Business problem first, technology second—combining data rigor with user-centered product execution.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-accent mb-2">01 · DISCOVER</div>
+          <h3 class="font-bold text-navy mb-1.5" data-i18n="wf1Title">Research &amp; Data Audit</h3>
+          <p class="text-xs text-muted leading-relaxed" data-i18n="wf1Desc">Analyze operational datasets, user surveys, and stakeholder journeys to isolate the highest-impact bottlenecks.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-accent mb-2">02 · MODEL</div>
+          <h3 class="font-bold text-navy mb-1.5" data-i18n="wf2Title">Business &amp; Decision Logic</h3>
+          <p class="text-xs text-muted leading-relaxed" data-i18n="wf2Desc">Define transparent financial models (NPV, payback, CAC), geospatial rules, and measurable KPIs.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-accent mb-2">03 · PROTOTYPE</div>
+          <h3 class="font-bold text-navy mb-1.5" data-i18n="wf3Title">UX/UI &amp; AI Prototyping</h3>
+          <p class="text-xs text-muted leading-relaxed" data-i18n="wf3Desc">Translate flows into clickable Figma designs and working web prototypes rapidly using Claude Code &amp; Codex.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-accent mb-2">04 · VALIDATE</div>
+          <h3 class="font-bold text-navy mb-1.5" data-i18n="wf4Title">Backtest &amp; Iterate</h3>
+          <p class="text-xs text-muted leading-relaxed" data-i18n="wf4Desc">Validate models against historical data without leakage and refine UX through real usability testing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-navy" data-i18n="skillsHeading">Skills &amp; Toolkit</h2>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold text-navy text-sm uppercase tracking-wide mb-3">Data &amp; Business Analysis</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-ink">
+          <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-accent border border-sky-200 font-semibold">Power BI (Dashboards &amp; DAX)</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Data Analysis</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Geospatial Analysis</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">NPV &amp; Payback</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">What-if Scenarios</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Backtesting</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold text-navy text-sm uppercase tracking-wide mb-3">UX/UI Design</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-ink">
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">User Research</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">User Flows</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Wireframing</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Prototyping</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Usability Testing</span>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-accent border border-sky-200 font-semibold">Figma</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold text-navy text-sm uppercase tracking-wide mb-3">Product &amp; Governance</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-ink">
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Requirements Definition</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">MVP Scoping</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">PDPA Compliance</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Accessibility</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold text-navy text-sm uppercase tracking-wide mb-3">AI-Assisted Development</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-ink">
+          <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-accent border border-sky-200 font-semibold">Claude Code</span>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-50 text-accent border border-sky-200 font-semibold">Codex</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Prompt Engineering</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold text-navy text-sm uppercase tracking-wide mb-3">Familiar With</h3>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-ink">
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Next.js</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">React</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">TypeScript</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Git / GitHub</span>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold text-navy text-sm uppercase tracking-wide mb-3">Education &amp; Languages</h3>
+        <p class="text-xs font-semibold text-ink">Thammasat University (GPA 3.26)</p>
+        <p class="text-xs text-muted mt-0.5 mb-2.5">B.Sc. in Digital Transformation &amp; Innovation</p>
+        <div class="flex flex-wrap gap-2 text-xs font-medium text-ink">
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">Thai (Native)</span>
+          <span class="px-2.5 py-1 rounded-lg bg-slate-100">English (Working Proficiency)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Footer -->
+  <footer id="contact" class="bg-navy text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <h2 class="text-2xl font-extrabold mb-2" data-i18n="contactHeading">Let's Connect</h2>
+        <p class="text-sm text-slate-300 max-w-md" data-i18n="contactDesc">
+          Available for internship opportunities in Product, Data Analytics, BI, UX/UI, and Digital Solutions.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button onclick="copyEmail()" id="copyEmailBtn" class="px-4 py-2.5 rounded-xl bg-white text-navy text-sm font-semibold hover:bg-sky-100 transition">
+          mannussawin.heart@gmail.com (Copy)
+        </button>
+        <a href="tel:0923341629" class="px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-sm font-semibold hover:bg-white/20 transition">
+          092-334-1629
+        </a>
+        <a href="https://github.com/lilboyheart69" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-sm font-semibold hover:bg-white/20 transition">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-white/10 text-center py-4 text-xs text-slate-400">
+      © 2026 Manussawin Khokayjaykait (Heart) · Built for GitHub Pages
+    </div>
+  </footer>
+
+  <!-- Interactive Case Study Modal -->
+  <div id="caseModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" onclick="if(event.target===this) closeModal()">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[88vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-slate-200 px-6 py-4 flex items-center justify-between">
+        <div>
+          <div id="modalPartner" class="text-xs font-bold uppercase tracking-wider text-accent"></div>
+          <h3 id="modalTitle" class="text-xl font-extrabold text-navy"></h3>
+        </div>
+        <button onclick="closeModal()" class="w-9 h-9 rounded-lg bg-slate-100 hover:bg-slate-200 text-ink font-bold text-lg">×</button>
+      </div>
+      <div id="modalBody" class="p-6 space-y-6 text-sm text-ink"></div>
+      <div class="sticky bottom-0 bg-slate-50 border-t border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+        <a id="modalDemoLink" href="#" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-navy text-white text-sm font-semibold hover:bg-accent transition">
+          Open Live Demo ↗
+        </a>
+        <button onclick="closeModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-sm font-semibold text-muted hover:text-navy">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentLang = 'en';
+
+    const i18n = {
+      en: {
+        navProjects: 'Case Studies', navWorkflow: 'How I Work', navSkills: 'Skills', navContact: 'Contact', navResume: 'Resume PDF',
+        heroBadge: 'Open for Internship · Product, Data & Digital Solutions',
+        heroTitle: 'Turning operational data & user research into high-ROI digital solutions.',
+        heroDesc: 'Undergraduate in Digital Transformation & Innovation at Thammasat University bridging Data & Business Analysis, UX/UI Product Design, and AI-Assisted Prototyping—delivering real-world solutions in partnership with EGAT, NIA, and DGA.',
+        heroCtaPrimary: 'Explore Case Studies', heroCtaSecondary: 'View Resume (PDF)',
+        heroPartnersLabel: 'Academic & National Partner Projects',
+        stat1: 'National-Partner Projects (EGAT, NIA, DGA)',
+        stat2: 'Real Hourly EV Charging Records Analyzed',
+        stat3: 'EV Stations Backtested (No Data Leakage)',
+        stat4: 'Citizens Researched (Ages 18–60+)',
+        projHeading: 'Featured Case Studies',
+        projSubheading: 'Click "Read Case Study" for full problem framing, methodology, charts, and validation—or launch the live interactive demos directly.',
+        btnCaseStudy: 'Read Case Study', btnLiveDemo: 'Launch Live Demo', btnPrototype: 'Open Clickable Prototype',
+        p1Tagline: "Investment decision-support web app for EGAT's EleX EV charging network",
+        p1M1: 'Slow-payback detection (5km)', p1M2: 'THB risk avoided (20 sites)', p1M3: 'Stations backtested',
+        p1Summary: "6 in 10 EleX stations opened in 2024–2025 exceeded EGAT's 7-year payback target (~3M THB per DC cabinet). I led the design of an internal decision-support app analyzing 6 months of real hourly charging data (959,920 sessions across 500 stations) to answer two questions: when to expand existing chargers and where to open new stations.",
+        p1B1: 'Built two financial & operational models: Charger Expansion (Erlang B) and New Station Siting (6-factor scoring + competitor map).',
+        p1B2: 'Specified automated hourly screening with department-specific email alerts and strict REAL / DERIVED / SIMULATED data labels.',
+        p1Note: '* Public demo uses sample/simulated datasets to demonstrate features without exposing internal EGAT data.',
+        p2Tagline: 'Mobile-first Bangkok one-day trip planner & local workshop marketplace',
+        p2M1: 'Year-1 target bookings', p2M2: 'Projected CAC', p2M3: 'Compliant handoff',
+        p2Summary: 'Planning a realistic 1-day trip in Bangkok across fragmented platforms is time-consuming, while local craft & food workshops struggle to reach customers. I designed and prototyped a mobile-first planner turning plain-language preferences into conflict-free itineraries with Plan Recovery and Ride Handoff.',
+        p2B1: 'Accessible drag-to-reorder timeline supporting keyboard navigation and Thai screen readers, plus automatic travel buffers & budget range.',
+        p2B2: 'Designed 5–10% commission model (8% base, zero markup to tourists) and Year-1 funnel (6,000 visitors → 600 confirmed bookings).',
+        p3Title: 'UX/UI Redesign: "Tang Rath" App',
+        p3Tagline: '"One Government, One Experience": citizen-first redesign for all ages',
+        p3M1: 'Lowest score (Verification)', p3M2: 'Completed a transaction', p3M3: 'Iterated prototype',
+        p3Summary: 'Researched 15 citizens aged 18–60+ (13 surveys + 2 farmer interviews) across a 7-touchpoint user journey. Translated pain points into 3 core solutions—Easy Verification, Smart Service Finder, and Clear Status Tracker—then iterated to Prototype V4 based on usability testing and presented to DGA.',
+        p3B1: 'Usability testing (3 participants, 3 tasks) revealed 3/3 missed recommended services (Task 2 avg: 132.7s).',
+        p3B2: 'Redesigned Prototype V4 to prompt interest selection post-login and route users straight to "Recommended for you".',
+        wfHeading: 'How I Work', wfSub: 'Business problem first, technology second—combining data rigor with user-centered product execution.',
+        wf1Title: 'Research & Data Audit', wf1Desc: 'Analyze operational datasets, user surveys, and stakeholder journeys to isolate the highest-impact bottlenecks.',
+        wf2Title: 'Business & Decision Logic', wf2Desc: 'Define transparent financial models (NPV, payback, CAC), geospatial rules, and measurable KPIs.',
+        wf3Title: 'UX/UI & AI Prototyping', wf3Desc: 'Translate flows into clickable Figma designs and working web prototypes rapidly using Claude Code & Codex.',
+        wf4Title: 'Backtest & Iterate', wf4Desc: 'Validate models against historical data without leakage and refine UX through real usability testing.',
+        skillsHeading: 'Skills & Toolkit',
+        contactHeading: "Let's Connect",
+        contactDesc: 'Available for internship opportunities in Product, Data Analytics, BI, UX/UI, and Digital Solutions.'
+      },
+      th: {
+        navProjects: 'ผลงานเด่น', navWorkflow: 'แนวคิดการทำงาน', navSkills: 'ทักษะ', navContact: 'ติดต่อ', navResume: 'เรซูเม่ PDF',
+        heroBadge: 'เปิดรับโอกาสฝึกงาน · Product, Data & Digital Solutions',
+        heroTitle: 'เปลี่ยนข้อมูลจริงและงานวิจัยผู้ใช้ ให้เป็นดิจิทัลโซลูชันที่วัดผล ROI ได้จริง',
+        heroDesc: 'นักศึกษาสาขาการแปลงโฉมทางดิจิทัลและนวัตกรรม มหาวิทยาลัยธรรมศาสตร์ ผสานทักษะด้าน Data & Business Analysis, UX/UI Product Design และ AI-Assisted Prototyping ผ่านโปรเจกต์จริงร่วมกับ กฟผ. (EGAT), สนช. (NIA) และ สพร. (DGA)',
+        heroCtaPrimary: 'ดูรายละเอียดโปรเจกต์', heroCtaSecondary: 'เปิดดู Resume (PDF)',
+        heroPartnersLabel: 'ผลงานร่วมกับหน่วยงานระดับประเทศ',
+        stat1: 'โปรเจกต์ร่วมกับหน่วยงานรัฐ (EGAT, NIA, DGA)',
+        stat2: 'ข้อมูลการชาร์จจริงรายชั่วโมงที่วิเคราะห์',
+        stat3: 'สถานี EV ที่ทดสอบย้อนหลัง (Backtest)',
+        stat4: 'ประชาชนที่ร่วมวิจัย (อายุ 18–60+ ปี)',
+        projHeading: 'กรณีศึกษาและผลงานเด่น (Case Studies)',
+        projSubheading: 'กด "อ่านกรณีศึกษา" เพื่อดูโจทย์ธุรกิจ วิธีวิเคราะห์ กราฟผลลัพธ์ และผลการทดสอบ หรือกดทดลองเล่น Live Demo ได้ทันที',
+        btnCaseStudy: 'อ่านกรณีศึกษา', btnLiveDemo: 'เปิดดู Live Demo', btnPrototype: 'เปิดต้นแบบคลิกได้',
+        p1Tagline: 'เว็บแอปสนับสนุนการตัดสินใจลงทุนเครือข่ายสถานีชาร์จ EleX โดย กฟผ.',
+        p1M1: 'คัดสถานีคืนทุนช้าแม่น (5 กม.)', p1M2: 'บาท เงินลงทุนที่เลี่ยงได้', p1M3: 'สถานีที่ทำ Backtest',
+        p1Summary: 'สถานี EleX ที่เปิดปี 2024–2025 ราว 6 ใน 10 แห่งคืนทุนเกินเกณฑ์ 7 ปี (ต้นทุนตู้ DC ~3 ล้านบาท) ผมจึงออกแบบเว็บแอปวิเคราะห์ข้อมูลการชาร์จจริง 6 เดือน (959,920 ครั้งจาก 500 สถานี) เพื่อตอบ 2 โจทย์หลัก: สถานีเดิมควรเพิ่มหัวชาร์จไหม และควรเปิดสถานีใหม่ที่ไหน',
+        p1B1: 'สร้าง 2 โมเดลตัดสินใจ: เพิ่มหัวชาร์จ (สูตร Erlang B) และเปิดสถานีใหม่ (ให้คะแนนทำเล 6 ปัจจัย + แผนที่คู่แข่ง + NPV/Payback)',
+        p1B2: 'ออกแบบระบบคัดกรองอัตโนมัติทุกชั่วโมงพร้อมส่งอีเมลแจ้งแยกแผนก และติดป้ายกำกับข้อมูล REAL / DERIVED / SIMULATED ชัดเจน',
+        p1Note: '* หน้าเว็บเดโมสาธารณะใช้ข้อมูลจำลองเพื่อสาธิตการทำงาน โดยไม่เปิดเผยข้อมูลภายในของ กฟผ.',
+        p2Tagline: 'เว็บแอปมือถือวางแผนเที่ยวกรุงเทพฯ 1 วัน พร้อมเชื่อมเวิร์กช็อปท้องถิ่น',
+        p2M1: 'เป้าการจองปีแรก', p2M2: 'ต้นทุนหาลูกค้า (CAC)', p2M3: 'ส่งต่อการจองถูกกฎหมาย',
+        p2Summary: 'นักท่องเที่ยวต้องเสียเวลาหาข้อมูลจากหลายแอปและเสี่ยงจัดรอบชนกัน ขณะที่ผู้จัดเวิร์กช็อปรายย่อยเข้าถึงลูกค้าใหม่ได้ยาก จึงออกแบบเว็บแอปมือถือที่รับโจทย์ด้วยภาษาธรรมชาติ สร้างแผนที่ไม่ชนเวลา พร้อมฟีเจอร์ Plan Recovery และ Ride Handoff',
+        p2B1: 'ไทม์ไลน์ลากสลับลำดับได้ รองรับคีย์บอร์ดและ Screen Reader ภาษาไทย พร้อมคำนวณเวลาเดินทางและงบประมาณอัตโนมัติ',
+        p2B2: 'ออกแบบโมเดลค่าคอมมิชชัน 5–10% (ฐาน 8% ไม่บวกราคาลูกค้า) และกรวยการตลาดปีแรก (ผู้เข้าชม 6,000 → จองยืนยัน 600 ครั้ง)',
+        p3Title: 'ออกแบบ UX/UI แอปพลิเคชัน "ทางรัฐ"',
+        p3Tagline: '"One Government, One Experience": ยกระดับประสบการณ์บริการรัฐเพื่อคนทุกวัย',
+        p3M1: 'คะแนนต่ำสุด (ยืนยันตัวตน)', p3M2: 'รายงานว่าทำรายการสำเร็จ', p3M3: 'เวอร์ชันหลังปรับปรุง',
+        p3Summary: 'วิจัยผู้ใช้ประชาชน 15 คน อายุ 18–60+ ปี (แบบสอบถาม 13 ราย + สัมภาษณ์เกษตรกร 2 ราย) วิเคราะห์ 7 Touchpoints แล้วแปลงเป็น 3 โซลูชันหลัก: Easy Verification, Smart Service Finder และ Clear Status Tracker ก่อนทดสอบและปรับเป็น Prototype V4 นำเสนอต่อ DGA',
+        p3B1: 'ผล Usability Testing (3 คน 3 ภารกิจ) พบว่าทั้ง 3/3 คนหาบริการแนะนำไม่เจอ (Task 2 เฉลี่ย 132.7 วินาที)',
+        p3B2: 'ปรับแก้ใน Prototype V4 ให้เด้งชวนบอกความสนใจหลังล็อกอิน และพาไปแท็บ "แนะนำสำหรับคุณ" ทันที',
+        wfHeading: 'แนวคิดการทำงาน (How I Work)', wfSub: 'เริ่มจากโจทย์ธุรกิจและผู้ใช้ก่อนเทคโนโลยี ผสานความแม่นยำของข้อมูลเข้ากับการออกแบบผลิตภัณฑ์',
+        wf1Title: 'วิจัยและตรวจข้อมูล', wf1Desc: 'วิเคราะห์ข้อมูลจริงและเส้นทางผู้ใช้เพื่อหาจุดคอขวดที่สร้างผลกระทบสูงสุด',
+        wf2Title: 'วางตรรกะธุรกิจและการเงิน', wf2Desc: 'กำหนดโมเดลทางการเงิน (NPV, Payback, CAC) กฎเชิงพื้นที่ และตัวชี้วัดที่ตรวจสอบได้',
+        wf3Title: 'ออกแบบ UX/UI และต้นแบบ AI', wf3Desc: 'แปลง Flow เป็นต้นแบบคลิกได้ใน Figma และเว็บแอปใช้งานได้จริงด้วย Claude Code & Codex',
+        wf4Title: 'ทดสอบย้อนหลังและปรับปรุง', wf4Desc: 'ทำ Backtest กับข้อมูลจริงโดยไม่มี Data Leakage และปรับ UX จากผล Usability Testing',
+        skillsHeading: 'ทักษะและเครื่องมือ (Skills & Toolkit)',
+        contactHeading: 'ติดต่อสอบถาม / นัดสัมภาษณ์',
+        contactDesc: 'พร้อมเริ่มฝึกงานในสาย Product, Data Analytics, BI, UX/UI และ Digital Solutions'
+      }
+    };
+
+    const caseStudies = {
+      backen: {
+        partner: 'In partnership with Electricity Generating Authority of Thailand (EGAT) · Nov 2026',
+        title: 'BackEN EV Intelligence',
+        demoUrl: 'https://backen-ev-demo.vercel.app',
+        bodyEn: `
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200"><div class="text-xs text-muted">Data Analyzed</div><div class="text-lg font-extrabold text-navy">959,920 sessions</div><div class="text-[11px] text-muted">500 stations · 6 months hourly</div></div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200"><div class="text-xs text-muted">Backtest Accuracy (5km)</div><div class="text-lg font-extrabold text-accent">87% vs 70%</div><div class="text-[11px] text-muted">20 slow-payback sites flagged</div></div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200"><div class="text-xs text-muted">Est. Risk Avoided</div><div class="text-lg font-extrabold text-navy">~62.4M THB</div><div class="text-[11px] text-muted">EGAT share ~23.6M THB</div></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-1.5">1. Business Problem</h4>
+            <p class="text-muted leading-relaxed">6 in 10 EleX stations opened in 2024–2025 took longer than 7 years to pay back (~3M THB CAPEX per DC cabinet + 22kV grid connection). Usage varied over 8x across location types, yet investment teams had to evaluate sites manually one by one.</p>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-2">2. Real Usage by Location Type (Sessions / Charger / Day)</h4>
+            <div class="space-y-2 text-xs">
+              <div><div class="flex justify-between mb-0.5"><span>Gas Station</span><span class="font-bold text-navy">11.1</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-navy rounded-full" style="width:100%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Convenience Store / Fast Food</span><span class="font-bold text-navy">6.8</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-accent rounded-full" style="width:61%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Shopping Mall</span><span class="font-bold text-navy">3.9</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-sky-500 rounded-full" style="width:35%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Hotel / Tourism</span><span class="font-bold text-navy">2.3</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-slate-400 rounded-full" style="width:21%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Transport Hub</span><span class="font-bold text-navy">1.3</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-rose-400 rounded-full" style="width:12%"></div></div></div>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-1.5">3. Two Decision Modules + Automated Screening</h4>
+            <ul class="list-disc pl-5 space-y-1 text-muted">
+              <li><strong>Charger Expansion:</strong> Uses Erlang B queueing formula to estimate peak lost customers and simulates +DC/AC additions across Conservative / Base / Optimistic NPV, IRR, and Payback.</li>
+              <li><strong>New Station Siting:</strong> Scores candidate zones (≥750m from existing sites) using 6 weighted factors + Huff gravity model to separate new demand from cannibalized traffic.</li>
+              <li><strong>Governance:</strong> Every number is labeled REAL, DERIVED, or SIMULATED; areas without nearby stations show a "Low Confidence" badge.</li>
+            </ul>
+          </div>
+        `,
+        bodyTh: `
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200"><div class="text-xs text-muted">ข้อมูลจริงที่วิเคราะห์</div><div class="text-lg font-extrabold text-navy">959,920 ครั้ง</div><div class="text-[11px] text-muted">500 สถานี · รายชั่วโมง 6 เดือน</div></div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200"><div class="text-xs text-muted">ความแม่นยำ Backtest (5 กม.)</div><div class="text-lg font-extrabold text-accent">87% เทียบสุ่ม 70%</div><div class="text-[11px] text-muted">เลี่ยงสถานีคืนทุนช้า 20 แห่ง</div></div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200"><div class="text-xs text-muted">เงินลงทุนที่ช่วยเลี่ยง</div><div class="text-lg font-extrabold text-navy">~62.4 ล้านบาท</div><div class="text-[11px] text-muted">ส่วนของ กฟผ. ~23.6 ล้านบาท</div></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-1.5">1. โจทย์ธุรกิจ</h4>
+            <p class="text-muted leading-relaxed">6 ใน 10 ของสถานี EleX ที่เปิดปี 2024–2025 คืนทุนเกินเกณฑ์ 7 ปี ทั้งที่ต้นทุนติดตั้งตู้ DC รวมงานต่อไฟ 22 kV อยู่ที่ ~3 ล้านบาท และทำเลแต่ละประเภทมียอดใช้งานต่างกันกว่า 8 เท่า</p>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-2">2. ยอดใช้งานจริงแยกตามประเภททำเล (ครั้ง / หัวชาร์จ / วัน)</h4>
+            <div class="space-y-2 text-xs">
+              <div><div class="flex justify-between mb-0.5"><span>ปั๊มน้ำมัน</span><span class="font-bold text-navy">11.1</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-navy rounded-full" style="width:100%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>ร้านสะดวกซื้อ / ฟาสต์ฟู้ด</span><span class="font-bold text-navy">6.8</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-accent rounded-full" style="width:61%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>ห้างสรรพสินค้า</span><span class="font-bold text-navy">3.9</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-sky-500 rounded-full" style="width:35%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>โรงแรม / ท่องเที่ยว</span><span class="font-bold text-navy">2.3</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-slate-400 rounded-full" style="width:21%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>จุดขนส่ง</span><span class="font-bold text-navy">1.3</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-rose-400 rounded-full" style="width:12%"></div></div></div>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-1.5">3. ระบบตัดสินใจ 2 โมดูล + คัดกรองอัตโนมัติ</h4>
+            <ul class="list-disc pl-5 space-y-1 text-muted">
+              <li><strong>เพิ่มหัวชาร์จ:</strong> ใช้สูตร Erlang B ประเมินลูกค้าที่เสียไปตอนหัวเต็ม และจำลอง NPV / IRR / คืนทุน 3 กรณี</li>
+              <li><strong>เปิดสถานีใหม่:</strong> ให้คะแนนทำเล 6 ปัจจัย + สูตร Huff แยกลูกค้าใหม่กับลูกค้าที่ย้ายมาจากสาขาเดิม</li>
+              <li><strong>ความโปร่งใสข้อมูล:</strong> ติดป้าย REAL / DERIVED / SIMULATED ทุกตัวเลข และแจ้งเตือน "ความเชื่อมั่นต่ำ" ในโซนที่ขาดข้อมูลรอบข้าง</li>
+            </ul>
+          </div>
+        `
+      },
+      oneday: {
+        partner: 'In partnership with National Innovation Agency (NIA), Thailand · Dec 2026',
+        title: 'ONE DAY THAI LIFE',
+        demoUrl: 'https://lilboyheart69.github.io/one-day-thai-life/',
+        bodyEn: `
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200"><div class="text-xs text-muted">Bangkok Visitors (2025)</div><div class="text-lg font-extrabold text-amber-800">56.9M</div><div class="text-[11px] text-muted">899.4B THB tourism revenue</div></div>
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200"><div class="text-xs text-muted">Year-1 Funnel Goal</div><div class="text-lg font-extrabold text-amber-800">600 Bookings</div><div class="text-[11px] text-muted">10% visitor-to-booking rate</div></div>
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200"><div class="text-xs text-muted">Commission &amp; CAC</div><div class="text-lg font-extrabold text-amber-800">8% / 120 ฿</div><div class="text-[11px] text-muted">Zero markup to tourists</div></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-1.5">1. Product Solution &amp; Differentiators</h4>
+            <ul class="list-disc pl-5 space-y-1 text-muted">
+              <li><strong>Plain-Language Input:</strong> Converts natural sentences into structured budget, time, and interest filters.</li>
+              <li><strong>Accessible Drag-to-Reorder Timeline:</strong> Works with keyboard &amp; Thai screen readers, auto-checking time clashes and travel buffers.</li>
+              <li><strong>Plan Recovery &amp; Ride Handoff:</strong> Suggests backup workshops if slots fill up or group size drops, and estimates ride-hailing timing &amp; fare.</li>
+              <li><strong>PDPA-Compliant Booking Handoff:</strong> Passes only essential booking details directly to verified local organizers.</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-2">2. Year-1 Marketing Funnel (60,000 THB Budget)</h4>
+            <div class="space-y-2 text-xs">
+              <div><div class="flex justify-between mb-0.5"><span>Unique Visitors</span><span class="font-bold">6,000 (100%)</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-400 rounded-full" style="width:100%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Itinerary Created</span><span class="font-bold">1,800 (30%)</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-500 rounded-full" style="width:65%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Booking Handoff</span><span class="font-bold">900 (50%)</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-600 rounded-full" style="width:42%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>Confirmed Bookings</span><span class="font-bold">600 (67%)</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-700 rounded-full" style="width:28%"></div></div></div>
+            </div>
+          </div>
+        `,
+        bodyTh: `
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200"><div class="text-xs text-muted">ผู้เยี่ยมเยือน กทม. (ปี 2568)</div><div class="text-lg font-extrabold text-amber-800">56.9 ล้านคน</div><div class="text-[11px] text-muted">รายได้ท่องเที่ยว 899.4 พันล้านบาท</div></div>
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200"><div class="text-xs text-muted">เป้าหมายปีแรก (SOM)</div><div class="text-lg font-extrabold text-amber-800">600 การจอง</div><div class="text-[11px] text-muted">Conversion 10% จากผู้เข้าชม</div></div>
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200"><div class="text-xs text-muted">ค่าคอมมิชชัน / CAC</div><div class="text-lg font-extrabold text-amber-800">8% / 120 ฿</div><div class="text-[11px] text-muted">ราคาเท่าหน้าร้าน ไม่บวกเพิ่ม</div></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-1.5">1. ฟีเจอร์หลักและจุดแตกต่าง</h4>
+            <ul class="list-disc pl-5 space-y-1 text-muted">
+              <li><strong>พิมพ์โจทย์ด้วยภาษาธรรมชาติ:</strong> แปลงประโยคทั่วไปเป็นตัวกรองงบ เวลา และความสนใจ</li>
+              <li><strong>ไทม์ไลน์ลากสลับได้ (Accessible):</strong> รองรับคีย์บอร์ดและ Screen Reader ภาษาไทย ตรวจรอบชนและเผื่อเวลาเดินทางอัตโนมัติ</li>
+              <li><strong>Plan Recovery &amp; Ride Handoff:</strong> ปรับแผนทันทีเมื่อรอบเต็มหรือกลุ่มเล็กลง พร้อมคำนวณเวลาและค่ารถโดยประมาณ</li>
+              <li><strong>PDPA-Compliant:</strong> ส่งต่อข้อมูลเฉพาะที่จำเป็นไปยังช่องทางทางการของผู้จัดกิจกรรม</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-2">2. กรวยการตลาดปีแรก (งบการตลาด 60,000 บาท)</h4>
+            <div class="space-y-2 text-xs">
+              <div><div class="flex justify-between mb-0.5"><span>ผู้เข้าชมไม่ซ้ำ</span><span class="font-bold">6,000 คน</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-400 rounded-full" style="width:100%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>สร้างแผนเที่ยว (30%)</span><span class="font-bold">1,800 คน</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-500 rounded-full" style="width:65%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>ส่งต่อการจอง (50%)</span><span class="font-bold">900 ครั้ง</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-600 rounded-full" style="width:42%"></div></div></div>
+              <div><div class="flex justify-between mb-0.5"><span>จองยืนยัน (67%)</span><span class="font-bold">600 ครั้ง</span></div><div class="h-2.5 bg-slate-100 rounded-full"><div class="h-2.5 bg-amber-700 rounded-full" style="width:28%"></div></div></div>
+            </div>
+          </div>
+        `
+      },
+      tangrath: {
+        partner: 'Presented to Digital Government Development Agency (DGA) · Nov 2026',
+        title: 'UX/UI Redesign: "Tang Rath" Government App',
+        demoUrl: 'https://claude.ai/artifact/UFFLcwb1UUcPwvpkAssQnm',
+        bodyEn: `
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-xs text-muted">Lowest Touchpoint</div><div class="text-lg font-extrabold text-emerald-800">3.23 / 5</div><div class="text-[11px] text-muted">TP2 Identity Verification</div></div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-xs text-muted">Completion Rate</div><div class="text-lg font-extrabold text-emerald-800">5 of 13</div><div class="text-[11px] text-muted">Finished a transaction</div></div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-xs text-muted">Usability Finding</div><div class="text-lg font-extrabold text-emerald-800">3 / 3 Missed</div><div class="text-[11px] text-muted">Fixed in Prototype V4</div></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-2">1. 7-Touchpoint Experience Scores (n = 13 surveys + 2 farmer interviews)</h4>
+            <div class="space-y-1.5 text-xs">
+              <div><div class="flex justify-between"><span>TP1 Open App</span><span class="font-bold">3.62</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:72%"></div></div></div>
+              <div><div class="flex justify-between"><span class="text-rose-700 font-semibold">TP2 Identity Verification (Lowest)</span><span class="font-bold text-rose-700">3.23</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-rose-500 rounded-full" style="width:64.6%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP3 Home / Menu</span><span class="font-bold">3.38</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-amber-500 rounded-full" style="width:67.6%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP4 Search Service</span><span class="font-bold">3.54</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:70.8%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP5 Read Details</span><span class="font-bold">3.92</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-600 rounded-full" style="width:78.4%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP6 Submit Request</span><span class="font-bold">3.50</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-amber-500 rounded-full" style="width:70%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP7 Check Status</span><span class="font-bold">3.64</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:72.8%"></div></div></div>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="p-4 rounded-xl bg-rose-50 border border-rose-200">
+              <div class="text-xs font-bold text-rose-800 mb-1">Before (V3 Usability Test)</div>
+              <p class="text-xs text-rose-900">2/3 couldn't find the interest button; 3/3 missed recommended services on Home (Task 2 avg: 132.7s).</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
+              <div class="text-xs font-bold text-emerald-800 mb-1">After (Prototype V4 Iteration)</div>
+              <p class="text-xs text-emerald-900">Added post-login interest prompt (skippable) and routed users directly to Services → "Recommended for you". Demo PIN: <strong>123456</strong>.</p>
+            </div>
+          </div>
+        `,
+        bodyTh: `
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-xs text-muted">จุดที่ได้คะแนนต่ำสุด</div><div class="text-lg font-extrabold text-emerald-800">3.23 / 5</div><div class="text-[11px] text-muted">TP2 การยืนยันตัวตน</div></div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-xs text-muted">ทำรายการสำเร็จ</div><div class="text-lg font-extrabold text-emerald-800">5 จาก 13 คน</div><div class="text-[11px] text-muted">จากกลุ่มตอบแบบสอบถาม</div></div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-xs text-muted">ผลทดสอบ Usability</div><div class="text-lg font-extrabold text-emerald-800">3 / 3 หาไม่เจอ</div><div class="text-[11px] text-muted">แก้แล้วใน Prototype V4</div></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy mb-2">1. คะแนนประสบการณ์ 7 Touchpoints (แบบสอบถาม 13 + สัมภาษณ์เกษตรกร 2 ราย)</h4>
+            <div class="space-y-1.5 text-xs">
+              <div><div class="flex justify-between"><span>TP1 เปิดแอป</span><span class="font-bold">3.62</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:72%"></div></div></div>
+              <div><div class="flex justify-between"><span class="text-rose-700 font-semibold">TP2 ยืนยันตัวตน (ต่ำสุด)</span><span class="font-bold text-rose-700">3.23</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-rose-500 rounded-full" style="width:64.6%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP3 หน้าแรก / เมนู</span><span class="font-bold">3.38</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-amber-500 rounded-full" style="width:67.6%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP4 ค้นหาบริการ</span><span class="font-bold">3.54</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:70.8%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP5 อ่านรายละเอียด</span><span class="font-bold">3.92</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-600 rounded-full" style="width:78.4%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP6 ดำเนินรายการ</span><span class="font-bold">3.50</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-amber-500 rounded-full" style="width:70%"></div></div></div>
+              <div><div class="flex justify-between"><span>TP7 ตรวจสอบผล</span><span class="font-bold">3.64</span></div><div class="h-2 bg-slate-100 rounded-full"><div class="h-2 bg-emerald-500 rounded-full" style="width:72.8%"></div></div></div>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="p-4 rounded-xl bg-rose-50 border border-rose-200">
+              <div class="text-xs font-bold text-rose-800 mb-1">ก่อนปรับปรุง (V3)</div>
+              <p class="text-xs text-rose-900">2/3 คนหาปุ่มบอกความสนใจไม่เจอ และ 3/3 คนหาบริการแนะนำไม่เจอ (Task 2 เฉลี่ย 132.7 วินาที)</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
+              <div class="text-xs font-bold text-emerald-800 mb-1">หลังปรับปรุง (Prototype V4)</div>
+              <p class="text-xs text-emerald-900">เพิ่มป๊อปอัปชวนบอกความสนใจหลังเข้าสู่ระบบ (ข้ามได้) และพาไปแท็บ "บริการ → แนะนำสำหรับคุณ" ทันที (PIN ทดลอง: <strong>123456</strong>)</p>
+            </div>
+          </div>
+        `
+      }
+    };
+
+    let activeModalKey = null;
+
+    function toggleLang() {
+      currentLang = currentLang === 'en' ? 'th' : 'en';
+      document.getElementById('langToggle').textContent = currentLang === 'en' ? 'TH' : 'EN';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang][key]) el.textContent = i18n[currentLang][key];
+      });
+      if (activeModalKey) openModal(activeModalKey);
+    }
+
+    function openModal(key) {
+      activeModalKey = key;
+      const item = caseStudies[key];
+      document.getElementById('modalPartner').textContent = item.partner;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalBody').innerHTML = currentLang === 'en' ? item.bodyEn : item.bodyTh;
+      document.getElementById('modalDemoLink').href = item.demoUrl;
+      const modal = document.getElementById('caseModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      activeModalKey = null;
+      const modal = document.getElementById('caseModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyEmail() {
+      navigator.clipboard.writeText('mannussawin.heart@gmail.com').then(() => {
+        const btn = document.getElementById('copyEmailBtn');
+        const original = btn.textContent;
+        btn.textContent = currentLang === 'en' ? 'Copied!' : 'คัดลอกอีเมลแล้ว!';
+        setTimeout(() => { btn.textContent = original; }, 1800);
+      });
+    }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
