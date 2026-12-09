@@ -752,6 +752,7 @@
         const key = el.getAttribute('data-i18n');
         if (i18n[currentLang][key]) el.textContent = i18n[currentLang][key];
       });
+      document.querySelectorAll('a[href^="assets/resume-"]').forEach(a => a.href = `assets/resume-${currentLang}.pdf`);
       if (activeModalKey) openModal(activeModalKey);
     }
 
